@@ -161,6 +161,28 @@
   background: var(--brand-dark);
 }
 
+/* Hinweis auf die kostenlosen Lernseiten */
+.pult-ai-lernseiten {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  background: rgb(32 91 110 / .06);
+  text-align: left;
+  text-decoration: none;
+}
+.pult-ai-lernseiten:hover { border-color: var(--brand); }
+.pult-ai-lernseiten strong { display: block; color: var(--brand-dark); font-size: 15px; }
+.pult-ai-lernseiten strong + span { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.pult-ai-lernseiten-icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border-radius: 50%; color: var(--brand); background: var(--surface); border: 1px solid var(--line); }
+.pult-ai-lernseiten-icon svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pult-ai-lernseiten-arrow { margin-left: auto; color: var(--brand); font-weight: 700; }
+
 @keyframes pult-ai-enter {
   from { opacity: 0; transform: translateY(12px); }
   to { opacity: 1; transform: translateY(0); }

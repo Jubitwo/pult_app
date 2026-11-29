@@ -2,7 +2,7 @@
   const dialog = document.querySelector("#pult-ai-dialog");
   if (!(dialog instanceof HTMLDialogElement)) return;
 
-  const storageKey = "pultAiPopupGesehen-v1";
+  const storageKey = "pultAiPopupGesehen-v2";
   const closeButton = dialog.querySelector(".pult-ai-close");
   let previouslyFocused = null;
   let previousScrollPosition = 0;
