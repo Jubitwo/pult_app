@@ -19,7 +19,11 @@ Anschließend [http://localhost:8000](http://localhost:8000) im Browser öffnen.
 3. Den Branch `main` veröffentlichen. Der Workflow in `.github/workflows/pages.yml` übernimmt den statischen Build und das Deployment.
 4. Vor dem Launch die markierten Anschrift- und Telefonangaben im Impressum sowie die Anschrift in der Datenschutzerklärung ergänzen.
 
-Alle Website- und Asset-Pfade sind relativ zum Projekt-Root. Es gibt keine Build-Schritte, externen Skripte oder serverseitigen Funktionen.
+Alle Website- und Asset-Pfade sind relativ zum Projekt-Root. Es gibt keine Build-Schritte, externen Skripte (außer dem Zählaufruf an GoatCounter) oder serverseitigen Funktionen.
+
+## Besucherstatistik (GoatCounter)
+
+[`assets/js/zaehler.js`](./assets/js/zaehler.js) zählt Seitenaufrufe cookielos über GoatCounter und ist in allen Seiten (außer den reinen Weiterleitungen) im `<head>` eingebunden. Es zählt nur auf `pult-app.de`, nicht bei lokaler Vorschau. Der Code des GoatCounter-Kontos steht oben in der Datei (`GOATCOUNTER_CODE`); die Auswertung liegt unter `https://pult.goatcounter.com`. Neue Seiten brauchen ebenfalls die Zeile `<script src="…/assets/js/zaehler.js" defer></script>`. Der Abschnitt „Anonyme Besucherstatistik mit GoatCounter“ in `datenschutz.html` beschreibt das.
 
 ## Website-Inhalte und Einstellungen
 
