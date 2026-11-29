@@ -185,7 +185,7 @@
   white-space: nowrap;
 }
 
-.ls-card h3 {
+.ls-card h4 {
   margin: 4px 0 0;
   color: var(--brand-dark);
   font-size: 19px;
@@ -231,6 +231,23 @@
 }
 
 .ls-open:hover { color: var(--brand-dark); text-decoration: underline; }
+
+/* Themen innerhalb eines Fachs */
+.ls-topic { margin-bottom: 30px; }
+.ls-topic[hidden], .ls-card[hidden] { display: none; }
+.ls-topic h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  color: var(--brand);
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: .02em;
+}
+.ls-topic h3::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.ls-level.ls-art-spiel { color: #fff; background: linear-gradient(110deg, #a77be6, #5aa8e0); }
+.ls-filter-spiel[aria-current="true"] { border-color: transparent; background: linear-gradient(110deg, #8a5fd0, #3f8fca); }
 
 /* PULT-Hinweis */
 .ls-pult {
