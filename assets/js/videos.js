@@ -7,6 +7,30 @@
       dauer: "0:55",
       hinweis: "Schau's dir an",
     },
+    "noten": {
+      src: "assets/videos/noten.mp4",
+      titel: "Noten eintragen und Notenblöcke anlegen",
+      dauer: "0:14",
+      hinweis: "Kurz gezeigt",
+    },
+    "organisation": {
+      src: "assets/videos/organisation.mp4",
+      titel: "Abhaklisten und Vermerke",
+      dauer: "0:11",
+      hinweis: "Kurz gezeigt",
+    },
+    "stundenplan": {
+      src: "assets/videos/stundenplan.mp4",
+      titel: "Stunde anlegen, Thema eintragen, Whiteboard zur Stunde",
+      dauer: "0:13",
+      hinweis: "Kurz gezeigt",
+    },
+    "whiteboard": {
+      src: "assets/videos/whiteboard.mp4",
+      titel: "Tafelbild auf echtem DIN-A4-Blatt",
+      dauer: "0:16",
+      hinweis: "Kurz gezeigt",
+    },
   };
 
   const slots = [...document.querySelectorAll("[data-video-slot]")]
