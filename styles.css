@@ -716,6 +716,7 @@ body:not(.pult-ai-page) .hero-visual:has(img[src*="web-pult-geraete"]) { width: 
   .hero-copy { grid-row: 2; }
   .hero-copy h1 { font-size: clamp(38px, 10vw, 52px); }
   .hero-grid, .feature-row { grid-template-columns: 1fr; }
+  .feature-list .feature-row#berichte { grid-template-columns: minmax(0, 1fr); }
   .pult-ai-page .hero-grid,
   .pult-ai-page .feature-row,
   .pult-ai-page .feature-row-reverse { grid-template-columns: 1fr; }
